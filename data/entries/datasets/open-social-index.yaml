@@ -1,0 +1,36 @@
+id: open-social-index
+type: dataset
+title: Open Social Index
+tagline: A dated catalogue of how 161 social platforms support online communities.
+description: >-
+  The December 2026 snapshot records one row per platform or software project.
+  Researchers can use it to identify communication tools for comparative case
+  selection, for example by filtering forums or group-chat services by protocol,
+  privacy defaults and client availability. Each row has source links, a verification
+  category and notes. The dataset describes platform features and uses a curated
+  sample. It has no records about users, posts or collaboration outcomes.
+  Musa Studios publishes the dataset and owns Reso, one of the listed platforms.
+domains: [social-sciences, design]
+collaboration-types: [community-based, distributed]
+scales: [community]
+modalities: [remote]
+maturity: emerging
+contributors: [MusaInc]
+status: published
+created: "2026-12-14"
+source_url: https://musastudios.co.uk/social-index/releases/v1.0.0/
+platform: other
+format: CSV, JSON, JSON Lines
+size: "161 records"
+license: CC-BY-4.0
+temporal_coverage: "2026-12-14 snapshot"
+version: "1.0.0"
+external_links:
+  - type: data
+    title: CSV snapshot
+    url: https://musastudios.co.uk/social-index/releases/v1.0.0/open-social-index-v1.0.0.csv
+  - type: docs
+    title: Methods and limitations
+    url: https://musastudios.co.uk/social-index/methodology.html
+related_entries: [discord, zulip]
+tags: [social-platforms, online-communities, federation, platform-features]
